@@ -1,0 +1,17 @@
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.content-box {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.content-box img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}

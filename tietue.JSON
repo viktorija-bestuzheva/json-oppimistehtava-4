@@ -1,0 +1,26 @@
+{
+  "otsikko": "JSON ja Fetch API",
+  "kuvaus": "JSON-datan käsittelyä ja tiedon hakemista JavaScriptillä.",
+  "kuva": "https://jaakkola.github.io/json/digi.JPG",
+  "opintojakso": {
+    "nimi": "Digitekniikat",
+    "tunnus": "DIG101",
+    "opintopisteet": 5
+  },
+  "sisalto": [
+    "low-code",
+    "sisällönhallintajärjestelmät",
+    "resposiivinen käyttöliittymä ja komponentit",
+    "tiedon haku julkisista palveluista rest-rajapinnan yli"
+  ],
+  "tekniikat": [
+    {
+      "aihe": "JSON-muotoinen data",
+      "linkki": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON"
+    },
+    {
+      "aihe": "Fetch API",
+      "linkki": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API"
+    }
+  ]
+}
